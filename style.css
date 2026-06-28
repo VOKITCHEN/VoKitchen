@@ -1,0 +1,16 @@
+
+const PRICES={m1:8,m2:12,tea:5,corn:10,flan:4};
+function calc(){
+ let t=0;
+ for(const k in PRICES){
+   const e=document.getElementById(k);
+   if(e)t+=Number(e.value||0)*PRICES[k];
+ }
+ const out=document.getElementById('total');
+ if(out) out.textContent='Total: $'+t;
+}
+document.querySelectorAll('input[type=number]').forEach(e=>e.oninput=calc);
+function checkout(){
+ window.location.href='https://buy.stripe.com/4gMfZa9Xg5Zy83n6D1aEE00';
+}
+calc();

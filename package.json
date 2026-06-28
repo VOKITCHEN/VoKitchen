@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Order | Vo Kitchen</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1>Order Online</h1>
+<div class="card">
+<p>Choose your order, then complete payment.</p>
+<ul>
+<li>Mango Sticky Rice: Small $8 / Large $12</li>
+<li>Thai Tea: $5 (+$1 toppings)</li>
+<li>Vietnamese Street Corn: $10</li>
+<li>Flan: $4</li>
+</ul>
+
+<label>Name</label><input placeholder="Your name">
+<label>Phone</label><input placeholder="Phone number">
+<label>Pickup Date</label><input type="date">
+<label>Pickup Time</label><input type="time">
+<label>Notes</label><textarea placeholder="Special instructions"></textarea>
+
+<a class="btn" href="https://buy.stripe.com/4gMfZa9Xg5Zy83n6D1aEE00" target="_blank">Proceed to Secure Payment</a>
+<p class="small">After paying, please text us your name and pickup time if requested.</p>
+</div>
+</body>
+</html>

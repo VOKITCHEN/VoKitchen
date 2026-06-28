@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vo Kitchen</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+<h1>Vo Kitchen</h1>
+<p>Homemade Vietnamese Desserts & Snacks</p>
+<a class="btn" href="order.html">Order Now</a>
+</header>
+
+<section class="cards">
+<div class="card"><h2>🥭 Mango Sticky Rice</h2><p>Small $8 • Large $12</p></div>
+<div class="card"><h2>🍵 Vietnamese Thai Tea</h2><p>$5 (+$1 Boba / Coffee Jelly)</p></div>
+<div class="card"><h2>🌽 Vietnamese Street Corn</h2><p>$10</p></div>
+<div class="card"><h2>🍮 Flan</h2><p>$4</p></div>
+</section>
+
+<section class="info">
+<h2>Catering</h2>
+<p>Message us for party trays and large orders.</p>
+<p><strong>Pickup:</strong> Fremont</p>
+<p><strong>Delivery:</strong> Large orders in Fremont, Union City & Milpitas.</p>
+<p><strong>Text:</strong> (510) 598-6199</p>
+<p><strong>Instagram:</strong> @vo.kitchen</p>
+</section>
+</body>
+</html>
